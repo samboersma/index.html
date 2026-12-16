@@ -1,0 +1,42 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #F1EFE9;
+  color: #292823;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  min-height: 100vh;
+  padding: 35px 5%;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  font-size: 11px;
+  letter-spacing: 3px;
+}
+
+.hero {
+  min-height: 85vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+
+.hero img {
+  width: min(650px, 85%);
+  height: auto;
+}
+
+.hero p {
+  font-size: 11px;
+  letter-spacing: 3px;
+}
